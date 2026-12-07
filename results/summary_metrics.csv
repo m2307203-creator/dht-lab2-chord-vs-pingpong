@@ -1,0 +1,7 @@
+experiment,algorithm,num_lookups,success_rate_pct,hop_count_mean,hop_count_std,hop_count_median,hop_count_p95,latency_ms_mean,latency_ms_std,latency_ms_median,latency_ms_p95,messages_mean,messages_std,messages_median,messages_p95,state_size_mean,state_size_std,maintenance_overhead_mean,maintenance_overhead_std,recovery_time_s
+exp1_stable,chord,15100,100.0,6.092,1.553,6.0,9.0,303.75,97.38,296.51,476.37,12.18,3.11,12.0,18.0,14.52,0.62,1.0106,0.5185,
+exp1_stable,pingpong,15100,97.5,4.893,0.972,5.0,6.0,481.93,151.0,549.62,633.7,2948.72,2020.14,2756.0,6434.0,6.0,1.23,0.8,0.0713,
+exp2_churn,chord,15100,96.24,7.293,2.267,7.0,11.0,412.7,192.89,372.9,797.6,14.81,4.68,14.0,23.0,14.52,0.62,1.1556,0.37,5.0
+exp2_churn,pingpong,15100,94.52,4.423,0.946,4.0,6.0,446.18,170.35,420.05,674.18,3522.31,2803.26,2111.5,8515.7,6.0,1.23,0.9312,0.0872,16.0
+exp3_mass_failure,chord,15100,99.95,6.072,1.561,6.0,9.0,304.67,101.46,296.77,480.46,12.15,3.13,12.0,18.0,14.52,0.62,1.0076,0.5168,9.0
+exp3_mass_failure,pingpong,15100,97.92,4.857,0.973,5.0,6.0,477.88,152.58,548.42,634.33,2959.59,2052.6,2781.0,6549.75,6.0,1.23,0.813,0.0784,19.0

@@ -1,0 +1,35 @@
+experiment_name: exp2_churn
+seed: 42
+
+network:
+  num_nodes: 1450
+  avg_degree: 6
+  rewire_prob: 0.30
+  min_edge_latency_ms: 5.0
+  max_edge_latency_ms: 45.0
+
+simulation:
+  duration_s: 1800.0
+  window_s: 15.0
+  num_lookups: 15100
+  lookup_timeout_ms: 1200.0
+  rpc_timeout_ms: 220.0
+
+churn:
+  mode: churn
+  failure_rate: 0.04          # 4% узлов (~58 узлов) по варианту
+  mean_lifetime_s: 450.0      # среднее время жизни узла 7.5 мин (норма 5-10 мин)
+  churn_step_s: 30.0          # интервал событий динамики
+  recovery_burst_time_s: 900.0 # контрольный всплеск отказов (4%) для замера Recovery Time
+
+chord:
+  m_bits: 16
+  successor_list_size: 6
+  stabilize_interval_s: 15.0
+  fix_fingers_interval_s: 10.0
+  check_pred_interval_s: 20.0
+
+pingpong:
+  ping_interval_s: 15.0
+  ers_ttls: [2, 4, 6]
+  ring_retry_penalty_ms: 60.0
